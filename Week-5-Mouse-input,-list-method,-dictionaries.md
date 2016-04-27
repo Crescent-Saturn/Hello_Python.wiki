@@ -1,10 +1,11 @@
 ###Mouse input
 ***
 Definition:  
-`def click(pos):`  
-`frame = simplegui.create_frame("Mouse selection", WIDTH, HEIGHT)`  
-`frame.set_mouseclick_handler(click)`
-
+```python
+def click(pos): 
+frame = simplegui.create_frame("Mouse selection", WIDTH, HEIGHT)  
+frame.set_mouseclick_handler(click)
+```
 ###List
 ***
 `list = []`  
